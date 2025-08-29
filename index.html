@@ -1,0 +1,59 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord Road King</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Staatliches&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Road King Logo" class="logo">
+            <h1>Tableau de bord Road King</h1>
+        </div>
+        <nav>
+            <a href="drivers.html" class="button">Gestion chauffeurs</a>
+            <a href="deliveries.html" class="button">Gestion livraisons</a>
+        </nav>
+    </header>
+    <main>
+        <section id="global-stats">
+            <h2>Statistiques Globales</h2>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h3>Livraisons terminées</h3>
+                    <p id="total-deliveries">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Distance totale</h3>
+                    <p><span id="total-distance">0</span> km</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Revenu total</h3>
+                    <p><span id="total-revenue">0</span> €</p>
+                </div>
+            </div>
+        </section>
+        <section id="driver-list">
+            <h2>Classement des Chauffeurs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Livraisons</th>
+                        <th>Distance</th>
+                        <th>Revenu</th>
+                    </tr>
+                </thead>
+                <tbody id="drivers-table-body">
+                    <!-- Les données des chauffeurs seront insérées ici par JavaScript -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
